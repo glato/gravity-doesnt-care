@@ -1,0 +1,1 @@
+* Before starting to do anything within a new, clean session with an empty context, make sure to have read .ai/rules/RULES.md.

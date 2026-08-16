@@ -1,0 +1,367 @@
+{
+  "Sun": [
+    "The word \"Sun\" comes from Old English \"sunne,\" while its Latin name Sol and Greek name Helios honor ancient sun gods and live on in words like solar and heliosphere.",
+    "Light reaching your skin today left the Sun's core as a photon that may have spent tens of thousands of years bouncing around inside the Sun before ever escaping into space.",
+    "The Sun holds about 99.8% of all the mass in the entire solar system - everything else, including all eight planets combined, barely makes up the rest.",
+    "Strangely, the Sun's outer atmosphere, the corona, runs hundreds of times hotter than its visible surface below it - a puzzle solar physicists are still working to fully explain.",
+    "In 2021, NASA's Parker Solar Probe became the first spacecraft to fly through the Sun's corona, surviving the plunge behind a specially engineered heat shield.",
+    "Galileo tracked sunspots through his telescope in 1610 and used their drift to prove the Sun itself rotates, though the sunspots' roughly 11-year rise-and-fall cycle wasn't discovered until over two centuries later.",
+    "The Sun constantly sheds a stream of charged particles called the solar wind, which sculpts planetary magnetic fields, powers auroras, and always blows comet tails away from the Sun.",
+    "Even from 150 million kilometers away, the Sun's gravity is so strong that if you could stand on its surface, you'd weigh nearly 28 times more than you do on Earth."
+  ],
+  "Mercury": [
+    "Mercury is named for the fleet-footed Roman messenger god because it zips around the Sun faster than any other planet; ancient Greeks first thought it was two separate objects, a morning star and an evening star.",
+    "By around the 4th century BC, Greek astronomers had realized their two supposed Mercury-sightings were actually the same planet seen at different times of day.",
+    "Mercury's rotation is locked in a rare 3:2 rhythm with its orbit, so from some spots on its surface you could watch the Sun rise, pause, briefly reverse, and rise again within a single day.",
+    "Despite sitting closest to the Sun's blast furnace, Mercury hides patches of water ice in permanently shadowed polar craters, confirmed by NASA's MESSENGER spacecraft in 2012.",
+    "Mercury has been slowly shrinking for billions of years as its oversized iron core cools, wrinkling the surface into long cliffs called lobate scarps up to a kilometer high.",
+    "Only two NASA missions have ever visited Mercury: Mariner 10 in the 1970s, and MESSENGER, which became its first orbiter in 2011 before deliberately crashing into the planet in 2015.",
+    "With virtually no atmosphere to trap or spread heat, Mercury swings between scorching days and frigid nights more extremely than anywhere else in the solar system.",
+    "You'd weigh only about 38% of your Earth weight on Mercury - almost exactly the same as on Mars, despite the two planets being completely different kinds of worlds.",
+    "A year on Mercury lasts just 88 Earth days, so it completes more than four orbits around the Sun in the time Earth completes just one."
+  ],
+  "Venus": [
+    "Venus is the only planet named after a goddess - the Roman deity of love and beauty - likely because it outshines everything in the night sky except the Moon.",
+    "Venus spins backwards compared to nearly every other planet, and so slowly that a single day there lasts longer than its entire year around the Sun.",
+    "A runaway greenhouse effect trapped by Venus's thick carbon dioxide atmosphere makes it the solar system's hottest planet, hotter even than Mercury, which orbits closer to the Sun.",
+    "Soviet Venera probes were the first spacecraft to land on another planet; Venera 13 survived Venus's crushing heat and pressure for about two hours in 1982, sending back the first color photos from its surface.",
+    "NASA's Magellan orbiter used radar to see through Venus's permanent clouds in the early 1990s, mapping 98% of the surface and revealing widespread volcanoes and a surface reshaped by lava relatively recently.",
+    "In the 1700s, astronomers used rare transits of Venus across the Sun, predicted by Edmond Halley, to calculate the true scale of the solar system for the first time.",
+    "In 2020, scientists reported a hint of phosphine gas in Venus's clouds, a substance that on Earth is linked to life, sparking an ongoing scientific debate over whether it's really there and what could be producing it.",
+    "Venus is close enough to Earth in size and mass - about 95% the diameter and 82% the mass - that it's often called Earth's 'twin planet', despite conditions on its surface being anything but familiar."
+  ],
+  "Earth": [
+    "Around 240 BC, the Greek scholar Eratosthenes calculated Earth's circumference using nothing more than shadows cast by sticks in two Egyptian cities - and landed within about 2% of the modern measured value.",
+    "Earth is the only planet in the solar system not named after a Greek or Roman god; its English name simply comes from Old English and Germanic words meaning \"the ground.\"",
+    "The leading theory for the Moon's origin holds that a Mars-sized protoplanet nicknamed Theia slammed into the young Earth around 4.5 billion years ago, with the debris eventually forming the Moon.",
+    "Earth's magnetic poles have flipped many times throughout geologic history, swapping north and south roughly every 200,000 to 300,000 years.",
+    "Earth is the only place in the known universe confirmed to host life, found in nearly every environment on its surface, from deep ocean trenches to frozen polar ice.",
+    "Earth's outer shell is broken into moving tectonic plates that constantly recycle its crust, a process not confirmed to be actively happening on any other rocky planet today.",
+    "Tidal drag from the Moon is very gradually slowing Earth's spin, lengthening the day by about 1.8 milliseconds per century - meaning dinosaurs lived through noticeably shorter days than ours.",
+    "Twin doughnut-shaped Van Allen radiation belts, held in place by Earth's magnetic field, trap charged particles streaming from the Sun and help shield life below from harmful radiation."
+  ],
+  "Moon": [
+    "The Moon most likely formed when a Mars-sized body known as Theia collided with the young Earth about 4.5 billion years ago, sending debris into orbit that clumped together into the Moon.",
+    "On July 20, 1969, Apollo 11's Neil Armstrong became the first human to walk on the Moon, radioing back the now-famous words about \"one small step for man.\"",
+    "Because the Moon has no wind, rain, or atmosphere to erode them, the footprints and rover tracks left by Apollo astronauts are expected to remain visible for millions of years.",
+    "The Moon is tidally locked to Earth and always shows the same face, but a slow wobble called libration lets observers on Earth glimpse about 59% of its surface over time.",
+    "No one had ever seen the Moon's far side until a Soviet probe photographed it in 1959; Apollo 8's crew became the first humans to see it with their own eyes in 1968.",
+    "The Moon drifts away from Earth by about 3.8 centimeters a year, roughly the speed fingernails grow, a rate scientists track precisely using mirrors astronauts left on the lunar surface.",
+    "Many scientists think that without the Moon's steadying gravity, Earth's axial tilt could wobble far more chaotically over millions of years, driving much more extreme swings in climate.",
+    "Moonquakes, some triggered by tidal stresses from Earth's pull, shake the Moon's interior and were recorded by seismometers that Apollo astronauts left behind on the surface.",
+    "The Moon's gravity is just 16.5% of Earth's, so an astronaut weighing 80 kg on Earth would weigh only about 13 kg there - enough to leap several meters in a single bound."
+  ],
+  "Mars": [
+    "Mars takes its name from the Roman god of war because ancient stargazers were struck by its blood-red color in the night sky; the Greeks called it Ares for the same reason.",
+    "Olympus Mons, a giant shield volcano on Mars, is the tallest known mountain in the solar system, roughly two and a half times the height of Mount Everest measured from base to peak.",
+    "Valles Marineris, a canyon system carved into the Martian surface, stretches thousands of kilometers - far enough to reach across the entire continental United States.",
+    "Mars once had a global magnetic field much like Earth's, but it shut down billions of years ago, leaving the planet's atmosphere exposed to being gradually stripped away by the solar wind.",
+    "NASA's Perseverance rover has found strong evidence that Jezero Crater once cradled a lake fed by a river delta, suggesting Mars may have been habitable billions of years ago.",
+    "Mars hosts the largest dust storms in the solar system; a planet-engulfing storm in 2018 blotted out sunlight for months and permanently silenced NASA's solar-powered Opportunity rover.",
+    "More than a hundred meteorites blasted off the Martian surface by ancient impacts have been found here on Earth, many of them recovered from the ice fields of Antarctica.",
+    "In the early 1900s, astronomer Percival Lowell popularized the idea that faint markings on Mars were canals built by an advanced civilization, a myth that fueled decades of Martian fiction before spacecraft proved it wrong.",
+    "You'd weigh just 38% of your Earth weight on Mars, the same reduced gravity as Mercury, even though Mars is a much smaller, rockier world.",
+    "A year on Mars lasts 687 Earth days, almost twice as long as an Earth year, even though a Martian day is only about 40 minutes longer than ours."
+  ],
+  "Phobos": [
+    "Phobos is named after the Greek god of fear and panic, son of Ares and twin brother of Deimos - a fitting name for a moon that looms unusually large in the Martian sky.",
+    "Phobos orbits Mars faster than the planet itself rotates, circling it in under 8 hours, so seen from the surface it appears to rise in the west and set in the east twice a day.",
+    "Phobos is spiraling closer to Mars by about 2 centimeters every year; within tens of millions of years it will likely be torn apart by tidal forces, possibly scattering into a ring around the planet.",
+    "Mysterious parallel grooves streak across Phobos; scientists once blamed them on the impact that carved its giant Stickney crater, but newer evidence suggests they may be debris ejected from impacts on Mars itself."
+  ],
+  "Deimos": [
+    "Deimos takes its name from the Greek god of dread, twin brother of Phobos - together the two were said to accompany their father Ares into battle.",
+    "Unlike Phobos, Deimos is slowly drifting away from Mars rather than spiraling inward, and could eventually escape into space entirely, though not for a very long time.",
+    "Deimos looks noticeably smoother than its sibling Phobos because a thick blanket of loose dust and debris has settled into and filled in many of its craters over time.",
+    "Because its orbit is just slightly longer than a Martian day, Deimos crawls across the Martian sky so slowly that it takes roughly two and a half days to go from rising to setting."
+  ],
+  "Jupiter": [
+    "Jupiter is named after the king of the Roman gods, whose name traces back to an ancient sky-father deity — the same root behind the Greek god Zeus.",
+    "More than 1,300 Earths could fit inside Jupiter, yet it spins so fast that a single day lasts under 10 hours, the shortest of any planet.",
+    "Jupiter's Great Red Spot is a storm wider than Earth that has raged for at least 150 years, though it has shrunk noticeably since the 1800s, when it was over three times Earth's width.",
+    "Jupiter has the strongest magnetic field of any planet, generated deep inside by an ocean of metallic hydrogen, and supercharged by sulfur and oxygen spewed out by Io's volcanoes.",
+    "NASA's Juno spacecraft found Jupiter's poles ringed by giant cyclones: eight circling the north pole and five around the south, locked together in a strangely stable geometric pattern.",
+    "Some scientists think Jupiter's enormous gravity helps shield the inner solar system from wandering comets and asteroids, though researchers still debate how big that protective effect really is.",
+    "Galileo's 1610 telescope observations of four moons circling Jupiter, not Earth, dealt a serious blow to the ancient Earth-centered model of the universe and helped usher in the Copernican revolution.",
+    "Jupiter radiates about twice as much heat as it receives from the Sun, still glowing with leftover warmth from its formation roughly 4.5 billion years ago.",
+    "Jupiter alone contains more mass than every other planet in the solar system combined - roughly two and a half times as much.",
+    "You'd weigh about two and a half times as much standing on Jupiter's cloud tops as you do on Earth."
+  ],
+  "Io": [
+    "Io is the most volcanically active body in the entire solar system, with hundreds of active volcanoes constantly repaving its surface faster than craters can form.",
+    "Io's volcanic fury comes from a gravitational tug-of-war: Jupiter's pull combined with rhythmic tugs from Europa and Ganymede flexes Io's interior, generating intense internal heat.",
+    "Some of Io's volcanic plumes blast lava and debris over 300 kilometers (190 miles) into space, tall enough to have been spotted by telescopes back on Earth.",
+    "Io's volcanic activity went unnoticed until 1979, when NASA engineer Linda Morabito spotted a faint plume in a Voyager 1 image, a chance discovery that reshaped our view of the moon.",
+    "Io is named after a priestess in Greek myth who was loved by Zeus and transformed into a heifer to hide her from his jealous wife, Hera.",
+    "Because Io orbits deep inside Jupiter's radiation belts, it's constantly bombarded with intense radiation, and its thin atmosphere is made largely of sulfur dioxide from its own eruptions."
+  ],
+  "Europa": [
+    "Beneath Europa's icy shell lies a global ocean that may hold more than twice as much water as all of Earth's oceans put together.",
+    "Europa is named after a Phoenician princess who, in Greek myth, was carried off to Crete by Zeus disguised as a white bull.",
+    "Thanks to its hidden ocean and likely chemical ingredients for life, Europa is considered one of the most promising places in the solar system to search for life beyond Earth.",
+    "NASA's Europa Clipper spacecraft, launched in October 2024, will make dozens of close flybys to study the moon's ice shell and the ocean hiding beneath it.",
+    "Europa's icy surface is crisscrossed with long reddish-brown cracks and streaks, likely formed as tidal forces from Jupiter constantly flex and fracture the ice.",
+    "Some telescope observations hint that plumes of water vapor may occasionally erupt from Europa's surface, offering a tempting way to sample its ocean without ever drilling through the ice."
+  ],
+  "Ganymede": [
+    "Ganymede is the largest moon in the solar system, bigger than the planet Mercury and the dwarf planet Pluto, though it weighs less than either.",
+    "Ganymede is the only moon known to generate its own magnetic field, complete with auroras, a discovery made by NASA's Galileo spacecraft in 1996.",
+    "Ganymede is named after a beautiful young Trojan prince whom Zeus brought to Mount Olympus to serve as cupbearer to the gods.",
+    "Beneath its icy shell, Ganymede likely hides a saltwater ocean that may contain more water than all of Earth's oceans combined.",
+    "Ganymede is locked in a precise orbital rhythm with Io and Europa called the Laplace resonance, completing one orbit for every two of Europa's and four of Io's.",
+    "ESA's JUICE spacecraft, launched in 2023, is on course to become the first probe ever to orbit a moon other than our own when it settles around Ganymede in the early 2030s."
+  ],
+  "Callisto": [
+    "Callisto has the oldest, most heavily cratered surface of any body in the solar system, barely changed in roughly 4 billion years.",
+    "Despite being covered in craters, Callisto shows almost no sign of geological activity, no volcanoes and no tectonic shifting, just ancient impact scars layered on more ancient impact scars.",
+    "Callisto orbits far enough from Jupiter to largely escape the tidal heating that torments Io, Europa, and Ganymede, which is likely why it never joined their orbital resonance.",
+    "Data from NASA's Galileo spacecraft hinted that Callisto too may hide a salty ocean beneath its icy, rocky crust, despite its dead, ancient-looking surface.",
+    "Callisto is named after a nymph in Greek myth who was transformed into a bear after catching the eye of Zeus."
+  ],
+  "Amalthea": [
+    "Amalthea is thought to be the reddest object in the solar system, colored either by sulfur drifting over from Io's volcanoes or by material embedded in its own icy body.",
+    "Discovered in 1892 by astronomer E. E. Barnard peering through a 36-inch telescope, Amalthea was the last moon in the solar system ever found by direct eye observation rather than photography.",
+    "Amalthea is oddly shaped, more like a lumpy potato than a sphere, and is scarred by a crater nearly as wide as the moon itself is thick.",
+    "Amalthea is named after the mythical she-goat, or in some versions a nymph, who nursed the infant Zeus with her milk on the island of Crete."
+  ],
+  "Himalia": [
+    "Himalia is Jupiter's largest irregular moon, circling the planet millions of kilometers out on a tilted, elongated path, a world apart from the neat circular orbits of the Galilean moons.",
+    "Himalia was discovered in 1904 by astronomer Charles Perrine, who spotted it on photographic plates decades after Galileo had found Jupiter's big moons by eye.",
+    "Himalia is thought to be a captured asteroid, likely the largest surviving fragment of a bigger object that broke apart, with fellow moons Elara, Leda, and Lysithea as its sibling pieces.",
+    "Himalia is named after a nymph of the island of Rhodes who, according to Greek myth, bore three sons to Zeus."
+  ],
+  "Saturn": [
+    "Saturn is named after the Roman god of agriculture and wealth, known to the Greeks as Cronus, leader of the Titans and father of Zeus.",
+    "Saturn is so light for its size that it would float in a bathtub big enough to hold it, since it is the only planet in the solar system less dense than water.",
+    "The rings are made almost entirely of water ice chunks ranging from dust grains to house-sized boulders, and despite spanning well over 100,000 kilometers, they are typically only about 10 meters thick.",
+    "Some scientists think the rings are surprisingly young, perhaps only 100 to 400 million years old, possibly formed when a small icy moon wandered too close and was torn apart by Saturn's gravity.",
+    "One provocative theory suggests a vanished moon nicknamed 'Chrysalis' was destroyed around 160 million years ago, both tipping over Saturn's spin axis and supplying the icy debris that became the rings.",
+    "A bizarre, perfectly six-sided jet-stream storm swirls around Saturn's north pole, wide enough to swallow four Earths, and has persisted since it was first spotted by Voyager in 1981.",
+    "Winds near Saturn's equator can top 1,800 kilometers per hour, among the fastest sustained winds found anywhere in the solar system.",
+    "The Cassini spacecraft ended its 13-year tour of Saturn in 2017 by deliberately diving into the planet's atmosphere, sending back data until the very last second to avoid contaminating any of Saturn's potentially habitable moons.",
+    "Despite being 95 times more massive than Earth, Saturn's gravity at its cloud tops is barely stronger than Earth's - only about 6% more - because the planet is so enormous and so light for its size."
+  ],
+  "Mimas": [
+    "Mimas was named after one of the Giants of Greek mythology who battled the Olympian gods, fitting for a moon that looks like it survived a battle of its own.",
+    "A single crater called Herschel, 140 kilometers wide, covers nearly a third of Mimas's diameter and gives the little moon its famous resemblance to the Death Star from Star Wars, a comparison NASA itself has embraced.",
+    "The impact that gouged out Herschel crater was so violent it left fractures on the opposite side of the moon and nearly shattered Mimas entirely.",
+    "Despite looking like a solid ball of ice, Mimas appears to wobble in a way that suggests it hides a sloshing subsurface ocean, or possibly a strangely elongated rocky core, beneath its frozen shell.",
+    "Mimas orbits in a 2:1 rhythm with Tethys, one of several gravitational 'dances' among Saturn's inner moons that has shaped their orbits over billions of years."
+  ],
+  "Enceladus": [
+    "Enceladus is named for one of the Titans' giant offspring in Greek myth, said to be buried under Mount Etna, an odd namesake for a moon now famous for erupting ice instead of fire.",
+    "Geysers at Enceladus's south pole blast water ice and vapor out at roughly 1,300 kilometers per hour through cracks nicknamed 'tiger stripes,' feeding material into one of Saturn's rings.",
+    "Because it is coated in fresh, clean ice from its own plumes, Enceladus reflects almost 100 percent of the sunlight that hits it, making it one of the most reflective objects in the entire solar system.",
+    "Cassini flew directly through Enceladus's plume and detected hydrogen gas, a strong sign that hydrothermal reactions are occurring on the seafloor of its hidden ocean, similar to vents on Earth that support life.",
+    "Scientists have identified organic molecules and even phosphorus, an essential ingredient for life as we know it, in the icy grains Enceladus sprays into space, making it one of the top targets in the search for life beyond Earth.",
+    "Enceladus and Dione are locked in a gravitational resonance that squeezes and flexes Enceladus's interior, generating the tidal heat that keeps its ocean liquid and its geysers erupting."
+  ],
+  "Tethys": [
+    "Tethys takes its name from a Titaness of Greek myth associated with the sea, appropriate for a moon made almost entirely of water ice.",
+    "A single crater named Odysseus spans about 400 kilometers, nearly two-fifths of the moon's own diameter, and is so large its rim has sagged and collapsed under its own weight over time.",
+    "A giant canyon called Ithaca Chasma runs for roughly 2,000 kilometers, about three-quarters of the way around Tethys, and may be a crack left over from the same impact that created Odysseus crater.",
+    "Tethys is locked in a 2:1 orbital resonance with Mimas, one of the gravitational partnerships that helps keep Saturn's inner moon system in a delicate long-term balance."
+  ],
+  "Dione": [
+    "Dione is named for a Titaness described in some Greek myths as a consort of Zeus and, in one tradition, the mother of Aphrodite.",
+    "When Voyager 1 flew past in 1980, it photographed mysterious bright streaks across Dione's surface; Cassini later revealed up close that these 'wispy terrain' features are actually towering cliffs of exposed ice carved by tectonic fractures.",
+    "Some of Dione's ice cliffs stretch for hundreds of kilometers and may be an older, quieter cousin of the active 'tiger stripe' fractures that vent geysers on nearby Enceladus.",
+    "Dione shares its orbit with two tiny companion moons, Helene and Polydeuces, which ride along at gravitationally stable points ahead of and behind it, a rare orbital arrangement called a trojan configuration."
+  ],
+  "Rhea": [
+    "Rhea is named after the Titaness who, in Greek mythology, was the mother of Zeus, Hera, and several other Olympian gods.",
+    "In 2008, Cassini picked up signals suggesting Rhea might have a faint ring of its own, which would have been a first for a moon, but later searches found no actual ring particles and the idea remains unconfirmed.",
+    "As Saturn's second-largest moon, Rhea is thought to be a fairly simple ball of ice and rock that never fully separated into distinct layers, unlike some of its differentiated neighbors.",
+    "Rhea's heavily cratered surface preserves a record of bombardment stretching back billions of years, making it look much like Earth's own Moon at first glance."
+  ],
+  "Titan": [
+    "Named for the primordial race of giant deities in Greek mythology, Titan lives up to its name as the second-largest moon in the entire solar system, bigger across than the planet Mercury.",
+    "Titan is the only moon in the solar system with a thick atmosphere, and the only place besides Earth known to have rivers, lakes, and seas of liquid on its surface, though there they're made of liquid methane and ethane instead of water.",
+    "In 2005, the European Huygens probe rode down through Titan's hazy orange sky and landed on its surface, the first and so far only landing ever achieved in the outer solar system, then kept transmitting data for over an hour from the frozen ground.",
+    "Beneath its icy crust, Titan is thought to hide a vast liquid water ocean, mixed with ammonia, sandwiched between layers of exotic high-pressure ice.",
+    "Titan's landscape looks eerily Earth-like from orbit, with dunes, river channels, and drainage networks carved by liquid hydrocarbons instead of water.",
+    "NASA's Dragonfly mission, a nuclear-powered rotorcraft, is being sent to Titan to fly between multiple sites and study its organic chemistry, which some scientists think resembles conditions on early Earth before life began."
+  ],
+  "Iapetus": [
+    "Iapetus is named after a Titan of Greek myth who was the father of Prometheus and, fittingly for this moon's split personality, associated with mortality and the divide between gods and men.",
+    "One hemisphere of Iapetus is as dark as coal while the other is as bright as fresh snow, a stark two-tone appearance that made the moon notoriously hard for early astronomers to track since it seemed to vanish and reappear.",
+    "The dark coating is now thought to come from dust shed by Phoebe and other outer moons, which spirals inward and gets baked onto Iapetus's leading hemisphere by sunlight, a process that snowballs as darker ice absorbs more heat and sublimates away.",
+    "A bizarre ridge of mountains runs almost exactly along Iapetus's equator, in places reaching 20 kilometers high, giving the moon a strange walnut-like shape unlike anything else known in the solar system.",
+    "Nobody is entirely sure how the equatorial ridge formed, with theories ranging from a collapsed ring of debris to stresses from the moon's own ancient, faster spin."
+  ],
+  "Hyperion": [
+    "Hyperion is named for one of the Titans in Greek mythology, associated with light and often called the 'watcher from above.'",
+    "Unlike almost every other moon, Hyperion tumbles chaotically as it orbits Saturn, its rotation axis and spin rate essentially unpredictable from one orbit to the next.",
+    "Roughly 40 percent of Hyperion's volume is empty space, giving it a strange, spongy, deeply pitted appearance that makes it look almost porous rather than solid.",
+    "Hyperion is one of the largest known irregularly shaped bodies in the solar system, never having settled into a round shape the way most sizable moons do."
+  ],
+  "Phoebe": [
+    "Phoebe is named after a Titaness in Greek mythology associated with the Moon and prophecy, an ancestor of the goddess Artemis.",
+    "Unlike Saturn's other major moons, Phoebe orbits backwards relative to Saturn's rotation, strong evidence that it wasn't born alongside the planet but was instead captured by its gravity long after the solar system formed.",
+    "Its composition and dark, dusty surface suggest Phoebe is a refugee from the distant Kuiper Belt, the icy reservoir of small bodies beyond Neptune, making it a rare close-up sample of that far-off region.",
+    "Dust knocked off Phoebe by impacts forms a colossal, extremely faint ring around Saturn discovered in 2009, so vast it would look twice the size of the full moon from Earth, and it likely darkens the leading face of Iapetus."
+  ],
+  "Uranus": [
+    "Uranus is named after the Greek god of the sky, Ouranos — the only planet named for a Greek deity rather than a Roman one.",
+    "William Herschel discovered Uranus in 1781, making it the first planet ever found with a telescope; he initially mistook it for a comet or a star.",
+    "Uranus spins almost completely on its side, tilted about 98 degrees, likely the result of a colossal collision with an Earth-sized body billions of years ago.",
+    "Because of its extreme tilt, each pole gets about 42 years of continuous sunlight followed by 42 years of darkness as Uranus orbits the Sun.",
+    "Its pale blue-green color comes from methane gas in the atmosphere, which absorbs red light and reflects blue light back into space.",
+    "Despite not being the farthest planet from the Sun, Uranus has the coldest atmosphere of any planet in the solar system, plunging to about minus 224 degrees Celsius.",
+    "Voyager 2 remains the only spacecraft ever to visit Uranus, flying past in January 1986 and discovering 10 new moons and 2 new rings during its brief encounter.",
+    "NASA has proposed a future Uranus Orbiter and Probe mission, identified by planetary scientists as a top priority for the next great flagship voyage to the outer solar system.",
+    "A year on Uranus lasts about 84 Earth years, so it still hasn't completed three full orbits of the Sun since William Herschel discovered it in 1781."
+  ],
+  "Miranda": [
+    "Miranda's surface is one of the strangest in the solar system, a chaotic patchwork of jumbled ridges, grooves, and terrains so mismatched that scientists once nicknamed it the 'Frankenstein moon.'",
+    "It hosts Verona Rupes, the tallest known cliff in the solar system, plunging roughly 20 kilometers — about ten times the depth of the Grand Canyon.",
+    "Because Miranda's gravity is so weak, a person falling off Verona Rupes would take around 12 minutes to reach the bottom, landing at highway speed.",
+    "Its patchwork terrain may have formed from intense tidal heating, or possibly from a violent impact that partially shattered the moon before it reassembled itself.",
+    "Miranda is named for the heroine of Shakespeare's 'The Tempest' and was discovered in 1948 by astronomer Gerard Kuiper, the last Uranian moon found from Earth before the space age.",
+    "All close-up knowledge of Miranda comes from a single brief flyby by Voyager 2 in 1986, leaving much of its far side still unmapped."
+  ],
+  "Ariel": [
+    "Ariel has the brightest, most reflective surface of Uranus's five major moons, hinting that it may also have the youngest surface.",
+    "Its surface is crisscrossed by a dense network of canyons and fault valleys, some plunging up to 10 kilometers deep, suggesting the moon was geologically active in its past.",
+    "Some of Ariel's valley floors appear to have been flooded and smoothed by icy flows, possibly slushy mixtures of water, ammonia, or methane erupting from within.",
+    "Named after a mischievous spirit from Shakespeare's 'The Tempest,' Ariel was discovered in 1851 by English astronomer William Lassell."
+  ],
+  "Umbriel": [
+    "Umbriel is the darkest of Uranus's major moons, reflecting only about 16 percent of the sunlight that hits it, and scientists still aren't sure exactly what darkened its ancient surface.",
+    "Unlike its neighbors, Umbriel shows almost no signs of past tectonic activity, leaving its heavily cratered face looking largely undisturbed for billions of years.",
+    "Its most famous feature is Wunda, a crater ringed by a mysterious bright deposit that stands out sharply against the moon's otherwise dark terrain.",
+    "Umbriel takes its name from a gloomy spirit in Alexander Pope's poem 'The Rape of the Lock' and was discovered alongside Ariel in 1851 by William Lassell."
+  ],
+  "Titania": [
+    "Titania is the largest moon of Uranus and the eighth-largest moon in the entire solar system.",
+    "It is scarred by Messina Chasma, a colossal canyon system stretching nearly 1,500 kilometers, almost a third of the way around the moon.",
+    "Long fault valleys cutting across Titania's icy crust suggest the moon was geologically active at some point after it formed, stretching and cracking its surface.",
+    "Titania is named after the Queen of the Fairies in Shakespeare's 'A Midsummer Night's Dream' and was discovered in 1787 by William Herschel, the same astronomer who discovered Uranus itself.",
+    "Some scientists suspect Titania may harbor a thin layer of liquid water beneath its icy shell, though this remains unconfirmed."
+  ],
+  "Oberon": [
+    "Oberon is the outermost of Uranus's major moons and the second largest, with a heavily cratered surface that looks like it has barely changed in billions of years.",
+    "Its largest crater, named Hamlet after the Shakespearean prince, stretches roughly 206 kilometers across.",
+    "Voyager 2 spotted a mountain on Oberon rising nearly 6 kilometers high and a canyon system running for hundreds of kilometers, hinting at a more active past than its cratered face suggests.",
+    "Dark, reddish material pooled on some crater floors may be carbon-rich debris that oozed up from inside the moon after impacts cracked its icy crust.",
+    "Named for the King of the Fairies in Shakespeare's 'A Midsummer Night's Dream,' Oberon was discovered in 1787 by William Herschel."
+  ],
+  "Puck": [
+    "Puck was discovered in December 1985 by Voyager 2, spotted in the spacecraft's images just weeks before its historic Uranus flyby — no telescope on Earth had ever seen it.",
+    "It is the largest of Uranus's small inner moons, orbiting in the gap between the planet's faint rings and its larger, better-known moons.",
+    "Puck's dark, heavily cratered surface shows traces of water ice mixed with darker material, similar to other small moons in the Uranian system.",
+    "True to its Shakespearean namesake, the mischievous sprite from 'A Midsummer Night's Dream,' Puck was one of the last major discoveries to come out of Voyager 2's brief but prolific Uranus encounter."
+  ],
+  "Neptune": [
+    "Neptune is named after the Roman god of the sea, a fitting tribute for a planet colored a deep, ocean-like blue.",
+    "Neptune was found in 1846 through mathematics alone: astronomers noticed wobbles in Uranus's orbit, calculated where an unseen planet must be, and pointed a telescope right at it.",
+    "The prediction was so precise that when astronomer Johann Galle looked through his telescope on September 23, 1846, he found Neptune within about one degree of the calculated spot.",
+    "Neptune is the windiest planet in the solar system, with storms clocked at up to 2,100 km/h (1,300 mph)—supersonic speeds far beyond anything on Earth.",
+    "In 1989 Voyager 2 photographed a colossal storm called the Great Dark Spot, roughly the size of Earth. By the time Hubble looked again a few years later, it had simply vanished.",
+    "Voyager 2 remains the only spacecraft ever to visit Neptune. Its single flyby in 1989 is still humanity's only close-up look at the planet.",
+    "Neptune's faint rings are named after the astronomers tied to its discovery—Galle, Le Verrier, Lassell, Arago, and Adams.",
+    "Before Voyager 2 arrived, Neptune was known to have just two moons, Triton and Nereid. Today astronomers count 16.",
+    "Neptune takes almost 165 Earth years to orbit the Sun - it completed its first full orbit since its 1846 discovery only in 2011."
+  ],
+  "Triton": [
+    "Triton is named for the merman son of Poseidon in Greek myth, a fitting name for the largest moon of the sea-god planet Neptune.",
+    "Triton is the only large moon in the solar system with a backwards orbit, strong evidence it was once a free Kuiper Belt object—much like Pluto—that Neptune's gravity later captured.",
+    "Triton was discovered just 17 days after Neptune itself, in 1846, by William Lassell, a self-taught English brewer who built his own telescope.",
+    "Voyager 2 spotted active geysers on Triton in 1989, blasting nitrogen gas and dark dust plumes roughly 8 km into the sky—rare direct evidence of ongoing geologic activity on a distant icy moon.",
+    "Much of Triton's surface looks like a cantaloupe rind, dimpled with strange rounded pits found nowhere else in the solar system.",
+    "Because Triton orbits backwards, Neptune's gravity is slowly dragging it inward. In a few billion years it will likely be torn apart, perhaps forming a spectacular ring."
+  ],
+  "Proteus": [
+    "Proteus takes its name from a shape-shifting sea god in Greek myth—apt for a moon whose lumpy, many-sided shape refuses to settle into a sphere.",
+    "Proteus orbits so close to Neptune and reflects so little light that it was invisible from Earth. Voyager 2 discovered it during its 1989 flyby.",
+    "Proteus is one of the darkest objects in the solar system, reflecting only about 6 percent of the sunlight that hits it—roughly as dark as coal.",
+    "Proteus is about as large as an object can get while still being irregularly shaped rather than rounded into a sphere by its own gravity. A single giant crater, Pharos, stretches over half its width."
+  ],
+  "Nereid": [
+    "Nereid is named for the Nereids, the sea-nymph daughters of Nereus who attended Poseidon (Neptune) in Greek mythology.",
+    "Discovered in 1949 by Gerard Kuiper, Nereid was Neptune's only other known moon besides Triton for the next 40 years, until Voyager 2 found more in 1989.",
+    "Nereid has one of the most lopsided orbits of any moon in the solar system—its distance from Neptune varies more than sevenfold between closest and farthest approach.",
+    "Nereid's odd orbit long suggested it was a captured object, but newer research hints it may instead be one of Neptune's original moons that survived the chaos of Triton's capture."
+  ],
+  "Ceres": [
+    "Named after the Roman goddess of agriculture and harvests, whose name also gave us the word \"cereal.\"",
+    "Discovered by Giuseppe Piazzi in 1801, Ceres was the very first object ever found in the asteroid belt — initially hailed as a brand-new planet.",
+    "Ceres has been reclassified twice: from planet to asteroid in the 1850s, then to dwarf planet in 2006, making it today the only dwarf planet in the inner solar system.",
+    "It holds roughly a third of the entire asteroid belt's total mass, making it by far the largest body between Mars and Jupiter.",
+    "NASA's Dawn mission found evidence of an ancient, now largely frozen ocean beneath Ceres' crust, along with an active ice volcano called Ahuna Mons.",
+    "The mysterious bright patches inside Occator Crater turned out to be salt deposits left behind as briny water rose up and evaporated, hinting at ongoing geologic activity.",
+    "You'd weigh less than 3% of your Earth weight on Ceres - someone who weighs 70 kg on Earth would weigh under 2 kg there."
+  ],
+  "Pluto": [
+    "Named by 11-year-old English schoolgirl Venetia Burney, who suggested the Roman god of the underworld — its first two letters also happen to honor astronomer Percival Lowell.",
+    "Discovered in 1930 by Clyde Tombaugh, a self-taught amateur astronomer, after a painstaking photographic search for a hypothesized \"Planet X.\"",
+    "Considered a planet for 76 years, Pluto was reclassified as a dwarf planet in 2006 once astronomers realized many similar icy worlds share its neighborhood.",
+    "Pluto and its largest moon Charon are so close in size that they orbit a shared point in space outside Pluto itself, leading some to call them a \"double dwarf planet.\"",
+    "NASA's New Horizons became the first spacecraft to visit Pluto in 2015, revealing a huge nitrogen-ice glacier known as Tombaugh Regio, nicknamed Pluto's \"heart.\"",
+    "That glacier, Sputnik Planitia, is ringed by towering water-ice mountains and has almost no craters, a sign its surface is geologically young — likely under 10 million years old.",
+    "Despite the deep cold, Pluto has a thin, hazy atmosphere with a bluish tint and patches of reddish surface material formed when sunlight processes simple organic molecules.",
+    "A pinch of Clyde Tombaugh's ashes rode aboard New Horizons, letting Pluto's discoverer symbolically complete the journey to the world he found 85 years earlier.",
+    "Pluto takes about 248 Earth years to complete one orbit of the Sun - it still hasn't finished a single full orbit since its discovery in 1930."
+  ],
+  "Charon": [
+    "Named for the mythological ferryman who rowed souls across the river Styx into the underworld — fitting company for Pluto, god of the dead.",
+    "Discovered in 1978, Charon is roughly half the diameter of Pluto, large enough that the pair is often described as a double dwarf planet rather than a planet and its moon.",
+    "Charon's north pole carries a reddish stain nicknamed Mordor Macula, thought to form from gases that escape Pluto's atmosphere and freeze onto its moon.",
+    "New Horizons revealed a vast canyon system on Charon, including Serenity Chasma, which runs far deeper and longer than Earth's Grand Canyon.",
+    "Those giant canyons suggest Charon once had a liquid water ocean beneath its icy shell that froze and expanded, cracking the surface open from within."
+  ],
+  "Styx": [
+    "Named for the mythical river separating the world of the living from the underworld, chosen through a public naming poll in 2013.",
+    "Discovered by the Hubble Space Telescope in 2012, Styx is the smallest of Pluto's five known moons and the second-closest to Pluto.",
+    "Like its sibling moons, Styx is thought to tumble chaotically rather than spin predictably, its rotation constantly nudged by the combined gravity of Pluto and Charon."
+  ],
+  "Nix": [
+    "Named for Nyx, the Greek goddess of night and darkness — fitting company for a moon orbiting the underworld god Pluto.",
+    "Discovered in 2005 alongside Hydra, Nix does not rotate predictably; it tumbles chaotically under the combined gravitational pull of Pluto and Charon.",
+    "New Horizons images revealed a large reddish patch on Nix, likely marking a major impact crater that exposed material unlike the rest of its icy surface."
+  ],
+  "Kerberos": [
+    "Named for the multi-headed hound that guards the gates of the underworld in Greek mythology, joining Pluto's other underworld-themed moons.",
+    "Hubble measurements of its gravitational pull suggested Kerberos was large and dark, but New Horizons revealed a small, surprisingly bright, double-lobed moon instead — a mismatch scientists still can't fully explain.",
+    "Its odd two-lobed shape hints that Kerberos may have formed when two smaller icy bodies gently merged together long ago."
+  ],
+  "Hydra": [
+    "Named for the nine-headed serpent of Greek myth — a nod to Pluto's former status as the ninth planet of the solar system.",
+    "Discovered by Hubble in 2005 alongside Nix, Hydra is the outermost of Pluto's five known moons and one of its largest.",
+    "Hydra's icy, irregular shape and unpredictable tumbling reflect a violent history, likely born from debris thrown out by an ancient collision near Pluto."
+  ],
+  "Haumea": [
+    "Named after the Hawaiian goddess of childbirth and fertility, fitting for a body that gave rise to a whole family of icy \"offspring\" objects nearby.",
+    "Haumea spins so fast that a single \"day\" takes under four hours — one of the fastest rotations of any large known body in the solar system, stretching it into a football-like shape.",
+    "In 2017, astronomers watching Haumea pass in front of a distant star discovered a ring around it, the first ring ever confirmed around a Kuiper Belt object.",
+    "Its extreme spin, elongated shape, ring, and even its moons may all trace back to one violent ancient collision.",
+    "Its two moons, Hi'iaka and Namaka, are both named for Haumea's daughters in Hawaiian mythology and were discovered just months apart in 2005.",
+    "Haumea orbits more than 43 times farther from the Sun than Earth does, taking nearly 285 Earth years to complete a single trip around it."
+  ],
+  "Hiiaka": [
+    "Named for Hi'iaka, the Hawaiian goddess of hula, chant, and healing, one of Haumea's mythological daughters.",
+    "Hi'iaka is the larger and outer of Haumea's two known moons, discovered in January 2005, with a surface that appears to be almost pure crystalline water ice.",
+    "Its nearly circular orbit suggests Hi'iaka formed from icy debris flung out during the same ancient collision that gave Haumea its unusual spin and shape."
+  ],
+  "Namaka": [
+    "Named for Namaka, the Hawaiian goddess of the sea and water, another of Haumea's mythological daughters.",
+    "Namaka is the smaller, inner moon of Haumea, discovered in mid-2005, just months after its sibling Hi'iaka.",
+    "Its orbit is unusually tilted and irregular, likely reshaped over time by the gravitational tug-of-war with its larger sibling moon."
+  ],
+  "Makemake": [
+    "Named after the creator god of fertility worshipped by the Rapa Nui people of Easter Island, chosen because the object was spotted shortly after Easter in 2005.",
+    "Before its official name was chosen, astronomers nicknamed it \"Easterbunny\" in honor of that Easter-season discovery.",
+    "Makemake is the second-brightest object in the Kuiper Belt as seen from Earth, outshone only by Pluto.",
+    "Its reddish-brown surface comes from methane ice that sunlight has chemically transformed into complex organic compounds over billions of years.",
+    "A small, charcoal-dark moon nicknamed MK 2 was found orbiting Makemake in 2016, having hidden for years in the glare of its much brighter parent body.",
+    "Makemake orbits nearly 46 times farther from the Sun than Earth, so distant that sunlight there is only about 1/2000th as bright as it is here."
+  ],
+  "Eris": [
+    "Named after the Greek goddess of strife and discord — a fitting name, since the debate its discovery sparked led directly to Pluto's demotion.",
+    "Its 2005 discovery by Mike Brown's team was informally nicknamed \"Xena\" for years before the IAU settled on the mythological name Eris.",
+    "Eris turned out to be about 27% more massive than Pluto despite being very close in size, briefly fueling talk of a possible tenth planet.",
+    "Its surface reflects roughly 96% of the sunlight that hits it, brighter than fresh snow, thanks to a thin coating of frozen methane.",
+    "Eris's only known moon, Dysnomia, is named for the demon goddess of lawlessness — fittingly, Eris's own daughter in Greek mythology.",
+    "Eris orbits so far from the Sun - more than 67 times farther out than Earth - that sunlight takes over 9 hours to reach it, compared to about 8 minutes for Earth."
+  ]
+}

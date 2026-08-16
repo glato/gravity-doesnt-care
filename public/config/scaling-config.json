@@ -1,0 +1,10 @@
+{
+  "distanceScale": 0.000002,
+  "sizeScale": 0.0001,
+  "timeScale": 3600,
+  "minPlanetDiameter": 0.5,
+  "minMoonDiameter": 0.01,
+  "maxViewDistance": 20000,
+  "comment": "Balanced scaling: Mercury at ~116 units, Earth at ~299 units, visible planets with slower time"
+}
+

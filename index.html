@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pluto Got Demoted, But Gravity Doesn’t Care.</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        background: #000;
+      }
+
+      #renderCanvas {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        outline: none;
+        touch-action: none;
+      }
+
+      /* Loading Screen */
+      #loading {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 24px;
+        z-index: 1000;
+        transition: opacity 0.5s;
+      }
+
+      #loading.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      /* Camera Hint - COMPACT - TOP CENTER */
+      #cameraHint {
+        position: fixed;
+        top: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(0, 0, 0, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 6px;
+        padding: 6px 14px;
+        color: white;
+        font-size: 12px;
+        line-height: 1.4;
+        z-index: 100;
+        pointer-events: none;
+        white-space: nowrap;
+      }
+
+      #cameraHint.hidden {
+        display: none;
+      }
+
+      #cameraHint kbd {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 3px;
+        padding: 0 5px;
+        margin: 0 2px;
+        font-family: inherit;
+        font-weight: bold;
+        color: #4fc3f7;
+      }
+
+      /* HUD Container - SMALLER & COMPACT - RIGHT TOP */
+      #hud {
+        position: fixed;
+        top: 8px;
+        right: 8px;
+        background: rgba(0, 0, 0, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 6px;
+        padding: 10px 12px;
+        color: white;
+        font-size: 11px;
+        line-height: 1.4;
+        min-width: 180px;
+        z-index: 100;
+        pointer-events: none;
+      }
+
+      #hud h3 {
+        margin: 0 0 6px 0;
+        font-size: 13px;
+        font-weight: bold;
+        color: #4fc3f7;
+      }
+
+      #hud .stat {
+        display: flex;
+        justify-content: space-between;
+        margin: 2px 0;
+      }
+
+      #hud .stat-label {
+        color: #aaa;
+        font-size: 10px;
+      }
+
+      #hud .stat-value {
+        color: #fff;
+        font-weight: 500;
+        font-size: 11px;
+      }
+
+      #hud .stat-value.on {
+        color: #4caf50;
+      }
+
+      #hud .stat-value.off {
+        color: #f44336;
+      }
+
+      #hud .divider {
+        height: 1px;
+        background: rgba(255, 255, 255, 0.15);
+        margin: 4px 0;
+      }
+
+      /* "Travel to" dropdown - the HUD itself ignores pointer events, so
+         explicitly re-enable them for this one interactive control */
+      #hud select#travel-select {
+        display: block;
+        width: 100%;
+        pointer-events: auto;
+        background: rgba(20, 20, 20, 0.9);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+        padding: 4px 6px;
+        font-size: 11px;
+        font-family: inherit;
+        cursor: pointer;
+        margin: 2px 0 6px 0;
+      }
+
+      #hud select#travel-select:hover,
+      #hud select#travel-select:focus {
+        border-color: #4fc3f7;
+        outline: none;
+      }
+
+      #hud select#travel-select option {
+        background: #111;
+        color: #fff;
+      }
+
+      /* Cinematic Tour toggle - same pointer-events override as the dropdown above */
+      #hud button#tour-toggle {
+        display: block;
+        width: 100%;
+        pointer-events: auto;
+        background: rgba(20, 20, 20, 0.9);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+        padding: 5px 6px;
+        font-size: 11px;
+        font-family: inherit;
+        cursor: pointer;
+        margin: 0 0 6px 0;
+      }
+
+      #hud button#tour-toggle:hover {
+        border-color: #4fc3f7;
+      }
+
+      #hud button#tour-toggle.active {
+        background: rgba(79, 195, 247, 0.2);
+        border-color: #4fc3f7;
+        color: #4fc3f7;
+      }
+
+      /* Science Facts toggle - same pointer-events override as the controls above */
+      #hud button#facts-toggle {
+        display: block;
+        width: 100%;
+        pointer-events: auto;
+        background: rgba(20, 20, 20, 0.9);
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 4px;
+        padding: 5px 6px;
+        font-size: 11px;
+        font-family: inherit;
+        cursor: pointer;
+        margin: 0 0 6px 0;
+      }
+
+      #hud button#facts-toggle:hover {
+        border-color: #4fc3f7;
+      }
+
+      #hud button#facts-toggle.active {
+        background: rgba(79, 195, 247, 0.2);
+        border-color: #4fc3f7;
+        color: #4fc3f7;
+      }
+
+      /* Tour caption - dedicated bottom-center overlay for the cinematic tour, fades in/out per leg */
+      #tourCaption {
+        position: fixed;
+        bottom: 9%;
+        left: 50%;
+        transform: translate(-50%, 10px);
+        color: #fff;
+        font-size: 26px;
+        font-weight: 300;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        text-shadow: 0 2px 16px rgba(0, 0, 0, 0.85);
+        opacity: 0;
+        pointer-events: none;
+        z-index: 90;
+        transition: opacity 0.9s ease, transform 0.9s ease;
+      }
+
+      #tourCaption.visible {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+
+      /* Science Fact card - bottom-right overlay shown during the Cinematic
+         Tour when the approached body has a fact and the feature is on */
+      #scienceFactCard {
+        position: fixed;
+        bottom: 8px;
+        right: 8px;
+        width: 300px;
+        max-width: calc(100vw - 16px);
+        background: rgba(0, 0, 0, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 8px;
+        padding: 12px 14px;
+        color: white;
+        font-size: 12px;
+        line-height: 1.5;
+        z-index: 95;
+        pointer-events: none;
+        opacity: 0;
+        transform: translateY(12px);
+        transition: opacity 0.7s ease, transform 0.7s ease;
+      }
+
+      #scienceFactCard.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      #scienceFactCard .science-fact-header {
+        font-size: 11px;
+        font-weight: bold;
+        color: #4fc3f7;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 6px;
+      }
+
+      /* Detail Hint - COMPACT - LEFT TOP (shown while no detail panel is open) */
+      #detailHint {
+        position: fixed;
+        top: 8px;
+        left: 8px;
+        background: rgba(0, 0, 0, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 6px;
+        padding: 6px 14px;
+        color: white;
+        font-size: 12px;
+        line-height: 1.4;
+        z-index: 100;
+        pointer-events: none;
+        white-space: nowrap;
+      }
+
+      #detailHint.hidden {
+        display: none;
+      }
+
+      /* Detail Panel - WIDER & DYNAMIC HEIGHT - LEFT TOP */
+      #detailPanel {
+        position: fixed;
+        top: 8px;
+        left: 8px;
+        background: rgba(0, 0, 0, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 6px;
+        padding: 12px;
+        color: white;
+        font-size: 11px;
+        line-height: 1.5;
+        width: 320px;
+        height: auto;
+        max-height: calc(100vh - 20px);
+        overflow-y: visible;
+        overflow-x: visible;
+        z-index: 100;
+        display: none;
+      }
+
+      #detailPanel.visible {
+        display: block;
+      }
+
+      #detailPanel h2 {
+        margin: 0 0 8px 0;
+        font-size: 15px;
+        font-weight: bold;
+        color: #4fc3f7;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        padding-bottom: 4px;
+      }
+
+      #detailPanel .section {
+        margin: 8px 0;
+      }
+
+      #detailPanel .section-title {
+        font-weight: bold;
+        color: #81d4fa;
+        margin-bottom: 4px;
+        font-size: 11px;
+      }
+
+      #detailPanel .detail-row {
+        display: flex;
+        justify-content: space-between;
+        margin: 2px 0;
+        padding-left: 8px;
+        font-size: 10px;
+      }
+
+      #detailPanel .detail-label {
+        color: #bbb;
+      }
+
+      #detailPanel .detail-value {
+        color: #fff;
+        font-weight: 500;
+      }
+
+      /* Labels (tooltips) */
+      .celestial-label {
+        position: fixed;
+        background: rgba(0, 0, 0, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 4px;
+        padding: 6px 10px;
+        color: white;
+        font-size: 12px;
+        pointer-events: none;
+        z-index: 50;
+        display: none;
+        white-space: nowrap;
+      }
+
+      .celestial-label.visible {
+        display: block;
+      }
+
+      .celestial-label .name {
+        font-weight: bold;
+        margin-bottom: 2px;
+      }
+
+      .celestial-label .info {
+        font-size: 10px;
+        color: #ccc;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="renderCanvas" tabindex="1"></canvas>
+    
+    <!-- Loading Screen -->
+    <div id="loading">
+      <div>Loading Solar System...</div>
+    </div>
+
+    <!-- Camera Hint (only visible while camera mode is OFF) -->
+    <div id="cameraHint">Press <kbd>C</kbd> for camera mode</div>
+
+    <!-- HUD -->
+    <div id="hud">
+      <h3>Solar System</h3>
+      <select id="travel-select" aria-label="Travel to celestial body">
+        <option value="" selected disabled>Travel to…</option>
+      </select>
+      <button id="tour-toggle" type="button">🎬 Cinematic Tour (T)</button>
+      <button id="facts-toggle" type="button">🔬 Science Facts: ON (F)</button>
+      <div class="divider"></div>
+
+      <div class="stat">
+        <span class="stat-label">FPS:</span>
+        <span class="stat-value" id="fps">60</span>
+      </div>
+      <div class="divider"></div>
+
+      <div class="stat">
+        <span class="stat-label">Object Details:</span>
+        <span class="stat-value" id="object-details">Click / ESC</span>
+      </div>
+
+      <div class="stat">
+        <span class="stat-label">Cam Controls:</span>
+        <span class="stat-value" id="cam-controls">W, A, S, D</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Cam Speed:</span>
+        <span class="stat-value" id="cam-speed">Q, E (1x)</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="stat">
+        <span class="stat-label">Orbits (1):</span>
+        <span class="stat-value on" id="orbits-status">ON</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Shapes (2):</span>
+        <span class="stat-value on" id="shapes-status">ON</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Labels (3):</span>
+        <span class="stat-value on" id="labels-status">ON</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Camera (C):</span>
+        <span class="stat-value off" id="camera-status">OFF</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="stat-label">Time Scale:</span>
+        <span class="stat-value" id="time-scale">1.0d/s</span>
+      </div>
+      <div class="divider"></div>
+      <div class="stat">
+        <span class="stat-label">Planets:</span>
+        <span class="stat-value" id="planets-count">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Dwarf Planets:</span>
+        <span class="stat-value" id="dwarf-planets-count">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Moons:</span>
+        <span class="stat-value" id="moons-count">0</span>
+      </div>
+    </div>
+
+    <!-- Detail Hint (only visible while no detail panel is open) -->
+    <div id="detailHint">Click on a celestial body or label for details</div>
+
+    <!-- Detail Panel -->
+    <div id="detailPanel">
+      <h2 id="detail-title">Sun</h2>
+      <div id="detail-content"></div>
+    </div>
+
+    <!-- Labels Container -->
+    <div id="labels-container"></div>
+
+    <!-- Cinematic Tour caption (bottom-center, shown per fly-by leg) -->
+    <div id="tourCaption"></div>
+
+    <!-- Science Fact card (bottom-right, shown per fly-by leg when a fact is available) -->
+    <div id="scienceFactCard">
+      <div class="science-fact-header">💡 Did you know?</div>
+      <div id="science-fact-text"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "flyby": {
+    "minDistance": 18,
+    "maxDistance": 300,
+    "radiusMultiplier": 4.0
+  },
+  "grand": {
+    "durationMinSeconds": 14,
+    "durationMaxSeconds": 27,
+    "speedMin": 30,
+    "speedMax": 650,
+    "runoutMin": 300,
+    "runoutMax": 900
+  },
+  "cluster": {
+    "durationMinSeconds": 8,
+    "durationMaxSeconds": 14,
+    "speedMin": 6,
+    "speedMax": 30,
+    "runoutMin": 40,
+    "runoutMax": 150
+  },
+  "sunFlyby": {
+    "durationMinSeconds": 16,
+    "durationMaxSeconds": 27,
+    "speedMin": 20,
+    "speedMax": 650,
+    "runoutMin": 500,
+    "runoutMax": 1200
+  },
+  "speedSmoothingSeconds": 3.0,
+  "heading": {
+    "smoothingPerSecond": 0.85
+  },
+  "proximitySlowdown": {
+    "enabled": true,
+    "radiusMultiplier": 6,
+    "minSpeedFactor": 0.20,
+    "maxRadiusFractionOfLeg": 0.35,
+    "edgeMarginFraction": 0.12
+  },
+  "sunGaze": {
+    "enabled": false,
+    "intervalMinSeconds": 15,
+    "intervalMaxSeconds": 30,
+    "blendSeconds": 1.2,
+    "holdMinSeconds": 1.5,
+    "holdMaxSeconds": 2.5
+  },
+  "banking": {
+    "maxRollDegrees": 15,
+    "sensitivity": 0.5,
+    "smoothingPerSecond": 6
+  }
+}

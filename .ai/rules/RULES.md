@@ -1,0 +1,2 @@
+* Before starting to do anything within a new, clean session with an empty context, make sure to have read ".ai/rules/01-general-software-architecture.md", ".ai/rules/02-babylonjs-development.md" and folow theres rukes.
+* Before starting to do anything within a new, clean session with an empty context, also get a good understanding of the application architecture and make sure to have read "docs/ARCHITECTURE.md.

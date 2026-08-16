@@ -1,0 +1,17 @@
+{
+  "targetFPS": 60,
+  "enableShadows": false,
+  "enableBloom": true,
+  "enableAtmosphere": true,
+  "enableRings": true,
+  "enableStarField": true,
+  "lodDistances": [50, 200, 1000],
+  "maxMoonsPerPlanet": 10,
+  "starFieldCount": 5000,
+  "antialias": true,
+  "hdr": true,
+  "enableScienceFacts": true
+}
+
+
+
